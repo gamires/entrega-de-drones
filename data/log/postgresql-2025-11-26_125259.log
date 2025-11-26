@@ -1,0 +1,6 @@
+2025-11-26 12:53:00 -03 LOG:  sistema de banco de dados foi desligado em 2025-11-26 12:52:12 -03
+2025-11-26 12:58:00 -03 LOG:  checkpoint starting: time
+2025-11-26 12:58:00 -03 LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.003 s, sync=0.032 s, total=0.103 s; sync files=2, longest=0.023 s, average=0.016 s; distance=0 kB, estimate=0 kB; lsn=0/1844E58, redo lsn=0/1844E00
+2025-11-26 13:15:58 -03 LOG:  desligando
+2025-11-26 13:15:59 -03 LOG:  checkpoint starting: shutdown immediate
+2025-11-26 13:15:59 -03 LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.094 s; sync files=0, longest=0.000 s, average=0.000 s; distance=0 kB, estimate=0 kB; lsn=0/1844F08, redo lsn=0/1844F08
